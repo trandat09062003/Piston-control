@@ -1,0 +1,12 @@
+build/
+*.asm
+*.lst
+*.rel
+*.rst
+*.sym
+*.cdb
+*.lk
+*.map
+*.noi
+*.ihx
+Result.log
